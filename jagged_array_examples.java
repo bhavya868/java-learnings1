@@ -18,4 +18,4 @@ class JaggedArrayStaircase {
         System.out.println();
 
     }
-} 
+}  
